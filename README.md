@@ -31,9 +31,12 @@ Matériel de cours et exercices pour la promotion data science de mai 2026.
 ├── cours/                # 01 Fondamentaux IA/ML/DL · 02 Checkpoint 9 Réseau de neurones
 │   │                     # 03 Forward & Backward Propagation · 04 Concevoir et entraîner des CNN
 │   │                     # 06 Encoder-Decoder and BERT · 07 Advanced Architectures (Autoencoders, VAE, Diffusion)
-│   │                     # (06 et 07 : NumPy et scikit-learn uniquement, pas besoin de TensorFlow)
-│   └── images/           # Illustrations des cours 03, 04, 06 et 07
-└── notebooks/            # Notebooks interactifs (Colab : activer le GPU pour le notebook 04)
+│   │                     # 08 RNN, LSTM et GRU : modéliser les séquences
+│   │                     # (06 à 08 : NumPy et scikit-learn uniquement ; Keras seulement pour la partie
+│   │                     #  application du cours 08)
+│   └── images/           # Illustrations des cours 03, 04, 06, 07 et 08
+├── notebooks/            # Notebooks interactifs (Colab : activer le GPU pour le notebook 04)
+└── TP/                   # TD de clôture : génération de prénoms avec RNN/LSTM/GRU (énoncé + guide + notebook)
 
 data/                     # Jeux de données partagés (CSV)
 ```
